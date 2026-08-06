@@ -1,1 +1,4 @@
-# README
+# README 
+.gitignore
+.idea
+.vscode
